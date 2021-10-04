@@ -13,17 +13,12 @@ use databasename
 show collections
 ```
 
-#To enter or use given collection
-
+### To enter or use given collection
+```
 use collectionname
+```
 
-
-show users
-
-
-#add credential for admin db 
-
+### Add credential for admin db 
+```
 db.createUser({user:"root",pwd:"root",roles:[{role:"userAdminAnyDatabase",db:"admin"}]})
-
-
-netsh int ip reset c:\resetlog.txt
+```
