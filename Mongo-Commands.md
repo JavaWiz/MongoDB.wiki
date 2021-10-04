@@ -13,10 +13,12 @@ use databasename
 show collections
 ```
 
-### To enter or use given collection
+### Create command
 ```
-use collectionname
+db.collection_name.insert({})
 ```
+
+
 
 ### Add credential for admin db 
 ```
