@@ -2,23 +2,19 @@
 ```
 show dbs
 ```
-
 ### To use database
 ```
 use databasename
 ```
-
 ### To list all collections
 ```
 show collections
 ```
-
 ### Create Commands
 ```
 db.collection_name.insertOne(data, options)
 db.collection_name.insertMany(data, options)
 ```
-
 ### Read Commands
 ```
 db.collection_name.find(filter, options)
