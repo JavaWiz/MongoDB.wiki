@@ -13,12 +13,28 @@ use databasename
 show collections
 ```
 
-### Create command
+### Create Commands
 ```
-db.collection_name.insert({})
+db.collection_name.insertOne(data, options)
+db.collection_name.insertMany(data, options)
 ```
 
-
+### Read Commands
+```
+db.collection_name.find(filter, options)
+db.collection_name.findOne(filter, options) - Find first match record
+```
+### Update Commands
+```
+db.collection_name.updateOne(filter, data, options)
+db.collection_name.updateMany(filter, data, options)
+db.collection_name.replceOne(filter, data, options) - Replace a document entirely with a new document
+```
+### Delete Commands
+```
+db.collection_name.deleteOne(filter, data, options)
+db.collection_name.deleteMany(filter, data, options)
+```
 
 ### Add credential for admin db 
 ```
