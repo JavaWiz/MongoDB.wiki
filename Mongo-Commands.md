@@ -23,6 +23,7 @@ db.collection_name.findOne(filter, options) - Find first match record
 ### Update Commands
 ```
 db.collection_name.updateOne(filter, data, options)
+- Example db.collection_name.updateOne({age: 18}, {$set:{status:'adult'}})
 db.collection_name.updateMany(filter, data, options)
 db.collection_name.replceOne(filter, data, options) - Replace a document entirely with a new document
 ```
